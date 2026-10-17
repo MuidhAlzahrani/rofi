@@ -1,0 +1,42 @@
+@theme "~/.config/rofi/appsearcher/theme/chain.rasi"
+
+* {
+    bg4: #00000080;
+    bg5: #E3DCD7;
+    bg7: #665353;
+}
+
+window {
+    background-color: @bg4;
+    border: 1px;
+    border-color: @bg5;
+    border-radius: 0px;
+    width: 200px;
+}
+
+inputbar {
+    enabled: false;
+}
+
+listview {
+    fixed-height: true;
+    cursor: pointer;
+    lines: 5;
+}
+
+element {
+    text-color: @bg5;
+    cursor: pointer;
+    padding: 8px 12px;
+}
+
+element selected normal, element selected active {
+    background-color: @bg5;
+    border-radius: 0px;
+    text-color: #282828;
+    cursor: pointer;
+}
+
+prompt {
+    enabled: false;
+}
