@@ -1,0 +1,2 @@
+/* list — the theme's own plain menu style (no icons) */
+@import "~/.config/themes/current/rofi.rasi"

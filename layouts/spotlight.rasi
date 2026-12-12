@@ -1,0 +1,27 @@
+/* spotlight — wide search bar, centred on screen */
+@import "~/.config/themes/current/rofi.rasi"
+
+configuration { show-icons: true; markup-rows: true; drun-display-format: "{name}  <span size='small' fgalpha='50%'>{generic}</span>"; }
+
+window {
+    location: center;
+    anchor:   center;
+    width:    800px;
+}
+mainbox  { padding: 16px; spacing: 12px; children: [ inputbar, listview ]; }
+inputbar {
+    padding:  14px 18px;
+    spacing:  12px;
+    children: [ textbox-search, entry ];
+}
+textbox-search {
+    expand: false;
+    str: "󰍉";
+    vertical-align: 0.5;
+    font: "CaskaydiaCove Nerd Font 16";
+    text-color: @ui-accent;
+}
+entry    { placeholder: "Search apps…"; vertical-align: 0.5; }
+listview { lines: 7; fixed-height: true; }
+element  { padding: 10px 14px; }
+element-icon { size: 28px; }

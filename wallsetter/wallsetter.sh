@@ -14,3 +14,6 @@ selection=$(echo "$display_list" | rofi -dmenu -i -theme "$HOME/.config/rofi/wal
 actual_file=$(ls "$WALLDIR" | grep "^${selection}\.")
 
 awww img "$WALLDIR/$actual_file" -t wipe --transition-fps 180
+
+# remember this wallpaper for the active theme (used by theme-switch.sh)
+echo "$actual_file" > "$HOME/.config/themes/current/wallpaper"

@@ -1,0 +1,33 @@
+/* grid — app grid with big icons */
+@import "~/.config/themes/current/rofi.rasi"
+
+configuration { show-icons: true; drun-display-format: "{name}"; }
+
+window   { location: center; width: 760px; }
+mainbox  { padding: 20px; spacing: 16px; children: [ inputbar, listview ]; }
+inputbar { padding: 12px 16px; children: [ entry ]; }
+
+listview {
+    columns: 6;
+    lines:   3;
+    spacing: 8px;
+    fixed-height: true;
+    fixed-columns: true;
+}
+
+element {
+    orientation:   vertical;
+    padding:       14px 6px;
+    spacing:       8px;
+    border:        2px;
+    border-color:  transparent;
+    border-radius: @ui-radius;
+}
+element-icon { size: 52px; horizontal-align: 0.5; }
+element-text { horizontal-align: 0.5; }
+element selected normal,
+element selected active {
+    background-color: @ui-surface;
+    text-color:       @ui-accent;
+    border-color:     @ui-accent;
+}
